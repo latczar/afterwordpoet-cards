@@ -31,7 +31,7 @@ CHANNELS_FILE = HERE / "buffer_channels.json"
 REPO = HERE                  # this folder is the public repo latczar/afterwordpoet-cards
 RAW = "https://raw.githubusercontent.com/latczar/afterwordpoet-cards/"   # + <commit>/<path>
 # UK time each post goes out on its day (hour 24 = midnight at the end of that day).
-# Audience is US + UK. TikTok is a phone reminder, so it's timed for when Lat is awake (7am Thailand).
+# Audience is US + UK. TikTok posts by itself (since 2 Dec 2026; reminders kept getting missed).
 POST_TIMES = {
     "instagram": (21, 0),   # 9pm UK = 4pm New York, 1pm Los Angeles
     "facebook":  (21, 0),
@@ -62,7 +62,7 @@ def create_post(service, channel_id, week, card, quote, due, urls, caption, draf
 
 # Which card size and publishing style each service gets.
 SERVICES = {
-    "tiktok":    {"size": "tiktok", "scheduling": "notification", "metadata": {}},
+    "tiktok":    {"size": "tiktok", "scheduling": "automatic", "metadata": {}},
     "instagram": {"size": "ig", "scheduling": "automatic",
                   "metadata": {"instagram": {"type": "post", "shouldShareToFeed": True}}},
     "facebook":  {"size": "ig", "scheduling": "automatic",

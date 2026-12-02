@@ -6,7 +6,7 @@ Everything runs on GitHub, in the public repo `latczar/afterwordpoet-cards`. Lat
 - One theme per week (`themes.txt`), with **1 quote a day** pre-written in `weeks/<date>-<theme>/lines.txt` (the quote bank). A theme lasts as many days as the gap to the next theme's date.
 - Each day's quote goes to Instagram and Facebook at 9pm UK and to TikTok at midnight UK.
 - From 1 Feb 2027 the "part 2" weeks reuse each theme with its second set of quotes. Spare Christmas and New Year quotes are in `weeks/_reserve/` for next December.
-- TikTok posts go out as Buffer phone reminders so Lat can add a trending sound.
+- TikTok posts go out by themselves (no sound). Reminders kept getting missed, so they were switched off on 2 Dec 2026.
 - When a week's cards are first needed, it makes them, records the quotes as used and marks the theme `[done]`.
 
 If something fails, GitHub emails Lat. When 2 or fewer written weeks are left, it opens a GitHub issue called "Quote bank running low".
